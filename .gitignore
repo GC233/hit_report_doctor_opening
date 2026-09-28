@@ -1,0 +1,17 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.thm
+*.toe
+*.lof
+*.lot
+*.run.xml
+/report.pdf
+/format-check/
